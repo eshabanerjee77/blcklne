@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090607">
+  <meta name="description" content="BLACKICE is a clearly labeled cybersecurity alert simulation.">
+  <title>BLACKICE // Security Simulation</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="grid-glow" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">B</span> BLACKICE <small>SECURITY SYSTEM</small></div>
+      <div class="live"><i aria-hidden="true"></i> SIMULATION MODE <span class="live-divider">/</span> CLIENT CONSOLE</div>
+    </header>
+
+    <section class="alert-strip" aria-label="Simulated security alert">
+      <span class="alert-mark" aria-hidden="true">!</span>
+      <strong>CRITICAL SECURITY ALERT</strong>
+      <span>UNAUTHORIZED ACCESS SIMULATION IN PROGRESS</span>
+      <small>EVENT // 001</small>
+    </section>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> BLACKICE // INCIDENT RESPONSE CONSOLE</div>
+      <h1 id="main-title">YOU ARE<br><span class="glitch" data-text="HACKED">HACKED</span></h1>
+      <p class="tagline">NETWORK ENDPOINT IDENTIFIED <span aria-hidden="true">—</span> PUBLIC IP DETECTED</p>
+      <p class="sub">A dramatic security interface is running in this browser. The readouts are approximate browser and connection details.</p>
+      <div class="sim-badge"><span aria-hidden="true">◈</span> CONTROLLED SIMULATION <i></i> NO DEVICE ACCESS</div>
+    </section>
+
+    <section class="status-grid">
+      <article class="panel main-panel">
+        <div class="panel-head"><span>▣ SIMULATED ALERT SEQUENCE</span><span class="red"><i aria-hidden="true"></i> RUNNING</span></div>
+        <div class="terminal" id="terminal" aria-live="polite">
+          <p><b>[SIM]</b> Initializing staged security interface...</p>
+          <p><b>[LOCAL]</b> Reading browser-reported classifications...</p>
+        </div>
+        <div class="progress-label"><span>DEMONSTRATION SEQUENCE</span><strong id="percent">0%</strong></div>
+        <div class="progress"><span id="bar"></span></div>
+        <div class="scan-state" id="scanState">No device scan or commands are running</div>
+      </article>
+
+      <aside class="panel info-panel" aria-labelledby="metadata-title">
+        <div class="panel-head"><span id="metadata-title">▤ CONNECTION METADATA</span><span class="green">BROWSER READOUT</span></div>
+        <div class="data-row ip-row"><label>PUBLIC IP ADDRESS</label><strong id="ip">Waiting for server…</strong><small>Observed by this website server</small></div>
+        <div class="data-row"><label>APPROXIMATE OPERATING SYSTEM</label><strong id="os">Detecting…</strong></div>
+        <div class="data-row"><label>BROWSER</label><strong id="browser">Detecting…</strong></div>
+        <div class="data-row"><label>DEVICE CATEGORY</label><strong id="device">Detecting…</strong></div>
+        <div class="data-row"><label>BROWSER LANGUAGE</label><strong id="language">—</strong></div>
+      </aside>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="panel">
+        <div class="panel-head"><span>▧ SIMULATION LOG</span><span class="green">● STREAMING</span></div>
+        <div class="log" id="log" aria-live="polite"></div>
+      </article>
+      <article class="panel scan-card">
+        <div class="scan-icon" aria-hidden="true">⌁</div>
+        <h2>DIAGNOSTIC ROUTINE</h2>
+        <p>Only browser-reported information is shown. This page does not access files, accounts, camera, or device controls.</p>
+        <div class="tag">STAGED SECURITY UI</div>
+      </article>
+    </section>
+
+    <section class="privacy-notice" aria-labelledby="privacy-title">
+      <div class="privacy-icon" aria-hidden="true">i</div>
+      <div>
+        <h2 id="privacy-title">SIMULATION & VISITOR LOG NOTICE</h2>
+        <p>This is a staged demo, not an actual device breach. For site security and analytics, BLACKICE records the connection IP, visit time, browser, approximate OS, device category, and session activity. The IP identifies a network connection, not a verified person. No files, accounts, camera, precise GPS location, or device hostname are accessed.</p>
+        <p class="storage-status" id="storageStatus">Checking visitor-log storage and retention…</p>
+      </div>
+    </section>
+
+    <footer><span>BLACKICE // CONTROLLED SIMULATION</span><span>NO DEVICE ACCESS · NO FILE SCANNING</span></footer>
+  </main>
+
+  <noscript><p class="noscript">This simulation needs JavaScript to show browser and connection readouts.</p></noscript>
+</body>
+</html>
