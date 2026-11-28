@@ -1,0 +1,14 @@
+{
+  "name": "blackice-prank",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A clearly disclosed cybersecurity-themed simulation with visitor security logs.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.23.1"
+  }
+}
