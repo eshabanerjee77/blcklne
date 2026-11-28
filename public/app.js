@@ -157,7 +157,7 @@
     $("percent").textContent = percent + "%";
     $("bar").style.width = percent + "%";
     $("scanState").textContent = percent === 100
-      ? "Metadata review complete · no device intrusion performed"
+      ? "Data review complete"
       : "Network metadata readout · sequence partially complete";
     step += 1;
     window.setTimeout(advance, 850);
