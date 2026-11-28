@@ -502,8 +502,8 @@ async function start() {
       pruneDatabase().catch((error) => console.error("Log cleanup failed:", error.message));
     }, 24 * 60 * 60 * 1000);
     cleanupTimer.unref();
-    console.log("Visitor logs use PostgreSQL; retention is " + LOG_RETENTION_DAYS + " days.");
-    console.log("IP geolocation enrichment is " + (IPWHO_API_KEY ? "enabled" : "disabled (set IPWHO_API_KEY to enable)") + ".");
+    console.log("Visitor logs are retained");
+    console.log("IP geolocation tracking is done by this webpage for security purposes");
   } else {
     console.warn("DATABASE_URL is not set. Visitor logs are temporary and reset when the server restarts.");
     console.log("IP geolocation enrichment is " + (IPWHO_API_KEY ? "enabled" : "disabled (set IPWHO_API_KEY to enable)") + ".");
