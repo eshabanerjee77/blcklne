@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090607">
+  <meta name="description" content="BLACKICE by VELVET.EXE.">
+  <title>BLACKICE</title>
+  <link rel="stylesheet" href="/style.css?v=blackice-terminal-v2">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="grid-glow" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">B</span> BLACKICE <small>SYSTEM INFO</small></div>
+      <div class="live"><i aria-hidden="true"></i>CAMOUFLAGE MODE <span class="live-divider">/</span>CONSOLE</div>
+    </header>
+
+    <section class="alert-strip" aria-label="Simulated security alert">
+      <span class="alert-mark" aria-hidden="true">!</span>
+      <strong>HOSTILE CONNECTION? METADATA CAPTURED</strong>
+      <span>NETWORK SOURCE RECORDED</span>
+      <small>SIMULATED ALERT</small>
+    </section>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> BLACKICE // CONNECTION TRACE</div>
+      <h1 id="main-title">YOU ARE NOT<br><span class="glitch" data-text="INVISIBLE.">INVISIBLE.</span></h1>
+      <p class="tagline">PUBLIC IP IDENTIFIED <span aria-hidden="true">—</span> NETWORK METADATA RECORDED</p>
+      <p class="sub">Your connection has left a trace. The details below are the network and browser metadata this website can actually observe.</p>
+      <div class="sim-badge"><span aria-hidden="true">◈</span> METADATA CAPTURED <i></i> SECURITY REVIEW LOGGED</div>
+    </section>
+
+    <section class="status-grid">
+      <article class="panel main-panel">
+        <div class="panel-head"><span>▣ CONNECTION ANALYSIS</span><span class="red"><i aria-hidden="true"></i> LIVE</span></div>
+        <div class="terminal" id="terminal" aria-live="polite">
+          <p><b>[SYS]</b> BLACKICE console initialized...</p>
+          <p><b>[NET]</b> Waiting for server-observed connection data...</p>
+        </div>
+        <div class="progress-label"><span>METADATA ANALYSIS SEQUENCE</span><strong id="percent">0%</strong></div>
+        <div class="progress"><span id="bar"></span></div>
+        <div class="scan-state" id="scanState">Network metadata only · no device intrusion</div>
+
+        <section class="command-console" aria-label="Simulated command transcript">
+          <div class="command-head">
+            <span>▣ OPERATOR CONSOLE</span>
+            <span class="command-mode">SIMULATED / READ-ONLY</span>
+          </div>
+          <div class="command-lines" aria-live="polite">
+            <div class="command-line"><span class="command-prompt-label">blackice@observer:~$</span> inspect --connection</div>
+            <div class="command-output">source.ip       <b id="cmdIp">awaiting server response...</b></div>
+            <div class="command-output">source.location <b id="cmdLocation">awaiting enrichment...</b></div>
+            <div class="command-output">network.provider <b id="cmdNetwork">awaiting enrichment...</b></div>
+            <div class="command-line"><span class="command-prompt-label">blackice@observer:~$</span> fingerprint --client</div>
+            <div class="command-output">client.profile  <b id="cmdClient">reading browser metadata...</b></div>
+            <div class="command-output">client.locale   <b id="cmdLocale">reading locale...</b></div>
+            <div class="command-output">hardware.mac    <b class="command-muted">not exposed to public web servers</b></div>
+          </div>
+          <div class="command-input"><span>blackice@observer:~$</span><i aria-hidden="true"></i></div>
+          <div class="command-footnote">DISPLAY TRANSCRIPT ONLY · NO REMOTE SHELL OR DEVICE COMMANDS</div>
+        </section>
+      </article>
+
+      <aside class="panel info-panel" aria-labelledby="metadata-title">
+        <div class="panel-head"><span id="metadata-title">▤ TARGET CONNECTION PROFILE</span><span class="green">NETWORK READOUT</span></div>
+        <div class="data-row ip-row"><label>PUBLIC IP ADDRESS</label><strong id="ip">Waiting for server…</strong><small>Address observed by this website's server</small></div>
+        <div class="data-row"><label>IP-DERIVED LOCATION · APPROXIMATE</label><strong id="geoLocation">Looking up…</strong></div>
+        <div class="data-row"><label>INTERNET PROVIDER / ISP</label><strong id="isp">Looking up…</strong></div>
+        <div class="data-row"><label>NETWORK / ASN</label><strong id="asn">Looking up…</strong></div>
+        <div class="data-row"><label>CONNECTION TYPE</label><strong id="connectionType">Looking up…</strong></div>
+        <div class="data-row"><label>OPERATING SYSTEM · APPROXIMATE</label><strong id="os">Detecting…</strong></div>
+        <div class="data-row"><label>BROWSER</label><strong id="browser">Detecting…</strong></div>
+        <div class="data-row"><label>DEVICE CATEGORY</label><strong id="device">Detecting…</strong></div>
+        <div class="data-row"><label>BROWSER LANGUAGE</label><strong id="language">—</strong></div>
+        <div class="data-row"><label>CLIENT TIME ZONE</label><strong id="clientTimezone">—</strong></div>
+        <div class="data-row"><label>DEVICE MAC ADDRESS</label><strong>NOT EXPOSED TO PUBLIC WEBSITES</strong><small>MAC addresses stay on the local network segment</small></div>
+      </aside>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="panel">
+        <div class="panel-head"><span>▧LOG</span><span class="green">● STREAMING</span></div>
+        <div class="log" id="log" aria-live="polite"></div>
+      </article>
+      <article class="panel scan-card">
+        <div class="scan-icon" aria-hidden="true">⌁</div>
+        <h2>DIAGNOSTIC ROUTINE</h2>
+        <p>Only browser-reported information is shown</p>
+        <div class="tag">SECURITY</div>
+      </article>
+    </section>
+
+    <section class="privacy-notice" aria-labelledby="privacy-title">
+      <div class="privacy-icon" aria-hidden="true">!</div>
+      <div>
+        <h2 id="privacy-title">CONNECTION DATA STORED FOR SECURITY REVIEW</h2>
+        <p>Public IP, ISP/ASN, approximate IP-derived location, OS/browser/device category, language, time zone and session activity are logged for security review. IP location is an estimate, not GPS or a street address. When enabled, the public IP is sent to IPWho.org for ISP and location enrichment.</p>
+        <p class="storage-status" id="storageStatus">Checking visitor log storage and retention…</p>
+      </div>
+    </section>
+
+    <footer><span>BLACKICE // VELVET.EXE</span><span>NETWORK METADATA · SECURITY LOGGING</span></footer>
+  </main>
+
+  <noscript><p class="noscript">BLACKICE requires JavaScript to display the connection metadata. No browser metadata is read while JavaScript is disabled.</p></noscript>
+</body>
+</html>
