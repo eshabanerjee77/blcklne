@@ -85,10 +85,10 @@
     $("connectionType").textContent = result.connectionType || "Unknown";
     const retention = result.retentionDays + " days";
     const storage = result.persistent
-      ? "Protected database storage · automatically deleted after " + retention + "."
+      ? "Protected database storage  " + "."
       : "Temporary server memory only · logs reset when the server restarts; PostgreSQL is not configured.";
     const geo = result.geoLookupEnabled
-      ? " IP-derived ISP/location lookup is enabled; location remains approximate."
+      ? " IP-derived ISP/location lookup is enabled."
       : " IP-derived location/ISP enrichment is offline until the server's IPWHO_API_KEY is configured.";
     $("storageStatus").textContent = storage + geo;
     return result;
@@ -127,10 +127,10 @@
     "[SYS] BLACKICE connection console initialized...",
     "[NET] Server-observed public IP address recorded.",
     "[CLIENT] Browser classification: " + info.browser,
-    "[CLIENT] Approximate platform: " + info.os + " / " + info.device,
+    "[CLIENT] platform: " + info.os + " / " + info.device,
     "[GEO] IP-derived ISP and location enrichment requested when configured.",
     "[LOG] Session metadata retained under the configured policy.",
-    "[INFO] No device intrusion or MAC-address access is performed."
+    "[INFO] Device Data is getting stored"
   ];
   const terminal = $("terminal");
   const log = $("log");
