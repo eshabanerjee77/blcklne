@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07100b">
+<title>BLACKICE // Visitor Activity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/dashboard.css">
+<script type="module" src="/motion-ui.js"></script>
+</head>
+<body>
+<main class="dash">
+  <header class="dash-header" data-reveal>
+    <div class="dash-brand"><span>◈ BLACKICE</span><small>PRIVATE VISITOR ACTIVITY</small></div>
+    <button class="refresh" id="refreshButton" type="button">REFRESH DATA</button>
+  </header>
+
+  <h1>VISITOR <span>ACTIVITY LOG</span></h1>
+  <p class="dash-subtitle">IP-derived network metadata, browser-reported device profile and visit timing · refreshes every 15 seconds</p>
+
+  <div class="storage-banner" id="storage">Checking database status…</div>
+  <div class="integrity-banner" id="integrity" role="status">Checking integrity ledger…</div>
+
+  <section class="metrics" aria-label="Site totals">
+    <div class="metric" data-reveal data-motion-hover><strong id="views">—</strong><span>PAGE VIEWS</span></div>
+    <div class="metric" data-reveal data-motion-hover><strong id="sessions">—</strong><span>UNIQUE TAB SESSIONS</span></div>
+    <div class="metric" data-reveal data-motion-hover><strong id="clicks">—</strong><span>PROFILE LINK CLICKS</span></div>
+  </section>
+
+  <section class="columns" aria-label="Visitor breakdowns">
+    <article class="panel" data-reveal data-motion-hover><h2 class="panel-head">OPERATING SYSTEMS</h2><div class="breakdown" id="os">Loading…</div></article>
+    <article class="panel" data-reveal data-motion-hover><h2 class="panel-head">BROWSERS</h2><div class="breakdown" id="browser">Loading…</div></article>
+    <article class="panel" data-reveal data-motion-hover><h2 class="panel-head">DEVICE CATEGORIES</h2><div class="breakdown" id="device">Loading…</div></article>
+  </section>
+
+  <section class="panel log-panel" data-reveal data-motion-hover>
+    <h2 class="panel-head">RECENT SESSIONS</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>IP ADDRESS</th><th>IP-EST. LOCATION</th><th>ISP / NETWORK</th><th>ASN</th><th>CONNECTION TYPE</th><th>OS</th><th>BROWSER</th><th>DEVICE</th><th>LANGUAGE</th><th>CLIENT TIME ZONE</th><th>VIEWS</th><th>FIRST SEEN</th><th>LAST SEEN</th><th>EST. ACTIVE SPAN</th></tr></thead>
+        <tbody id="recent"><tr><td class="empty" colspan="14">Loading…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel log-panel" data-reveal data-motion-hover>
+    <h2 class="panel-head">LATEST VISIT EVENTS</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>VISIT TIME</th><th>IP ADDRESS</th><th>IP-EST. LOCATION</th><th>ISP / NETWORK</th><th>ASN</th><th>SESSION ID</th><th>OS</th><th>BROWSER</th><th>DEVICE</th><th>LANGUAGE</th><th>CLIENT TIME ZONE</th><th>CONNECTION TYPE</th></tr></thead>
+        <tbody id="events"><tr><td class="empty" colspan="12">Loading…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="note" data-reveal>An IP identifies a network connection, not a verified person. City/region and ISP are estimates from an external IP geolocation database; VPNs, proxies, mobile gateways and shared networks can affect results. Browser, OS and device categories are approximate. Ordinary websites cannot retrieve a remote visitor's MAC address. Records are available only in this authenticated dashboard and are removed after the configured retention period. IP addresses are sent to IPWho.org for geolocation enrichment when IPWHO_API_KEY is enabled.</p>
+</main>
+
+<script src="/dashboard.js" defer></script>
+</body>
+</html>
