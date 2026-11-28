@@ -58,7 +58,7 @@ app.post("/api/profile-click", (_req, res) => {
 function requireDashboard(req, res, next) {
   if (!DASHBOARD_PASSWORD) return res.status(503).send("Set DASHBOARD_PASSWORD in Render environment variables.");
   const header = req.headers.authorization || "";
-  const expected = "Basic " + Buffer.from("admin:" + DASHBOARD_PASSWORD).toString("base64");
+  const expected = "Basic " + Buffer.from("greatest_girl_ever:" + DASHBOARD_PASSWORD).toString("base64");
   const a = Buffer.from(header);
   const b = Buffer.from(expected);
   if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
