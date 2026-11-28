@@ -319,7 +319,7 @@ async function start() {
       pruneDatabase().catch((error) => console.error("Log cleanup failed:", error.message));
     }, 24 * 60 * 60 * 1000);
     cleanupTimer.unref();
-    console.log("Visitor logs use PostgreSQL; retention is " + LOG_RETENTION_DAYS + " days.");
+    console.log("Visitor logs are currently stored");
   } else {
     console.warn("DATABASE_URL is not set. Visitor logs are temporary and reset when the server restarts.");
     const cleanupTimer = setInterval(pruneMemory, 60 * 60 * 1000);
